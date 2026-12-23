@@ -30,6 +30,8 @@
 
 `sb_secret_`으로 시작하는 비밀 키는 이 저장소에 넣지 않습니다. 글을 올리는 n8n의 자격증명에만 넣습니다.
 
+메일을 받을 사람은 `supabase/subscribers.sql`을 실행하면 생기는 `subscribers` 표에서 관리합니다. 이 표는 사이트에서 읽을 수 없고, 주소는 이 저장소에 적지 않습니다.
+
 글을 숨기려면 Supabase의 `cards` 표에서 그 날짜 줄들의 `published`를 `false`로 바꿉니다.
 
 ## 내 컴퓨터에서 보기
