@@ -1,0 +1,40 @@
+/* 모바일: 카드가 화면 폭을 꽉 채우고, 옆으로 밀어 넘긴다. 해설은 카드 아래에 이어서 나온다 */
+.bar { position: sticky; top: 0; z-index: 2; padding: 0 16px; background: var(--bg); }
+.brand { font-size: 15px; letter-spacing: 1px; line-height: 48px; }
+.bar nav { gap: 18px; }
+.bar nav a { font-size: 14px; line-height: 47px; }
+
+/* 카드 */
+.day { gap: 10px; padding: 10px 16px; font-size: 14px; }
+.day h1 { font-size: 16px; }
+.day .newer { text-align: right; }
+.track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.track::-webkit-scrollbar { display: none; }
+.frame { flex: 0 0 100%; aspect-ratio: 1; background: var(--card); scroll-snap-align: center; scroll-snap-stop: always; }
+.frame img { width: 100%; height: 100%; }
+.dots { display: flex; justify-content: center; padding: 6px 0 0; }
+.dots a { padding: 8px 5px; }
+.dots a::before { content: ''; display: block; width: 7px; height: 7px; border-radius: 50%; background: #45517A; }
+.dots a[aria-current]::before { background: #fff; }
+
+/* 카드 아래 해설 */
+.about { padding: 8px 18px 36px; }
+.about h2 { margin: 0; font-size: 21px; line-height: 1.42; letter-spacing: -.3px; }
+.about .tag { color: var(--sub); font-size: 13px; font-weight: 700; }
+.about .lead { margin: 12px 0 0; font-size: 16px; line-height: 1.75; }
+.about .detail { margin-top: 22px; font-size: 16px; line-height: 1.75; }
+.about .detail section { margin-bottom: 20px; }
+.about .detail h3 { font-size: 15px; }
+.about .detail dl { font-size: 15px; }
+.about .detail .more { font-size: 14px; }
+.about .links { display: flex; gap: 10px; margin-top: 6px; }
+.about .links a { flex: 1; padding: 11px 0; border-radius: 8px; background: var(--panel); text-align: center; font-size: 15px; font-weight: 700; }
+.about .titles { margin-top: 12px; }
+.about .titles b { font-size: 17px; font-weight: 700; }
+
+/* 지난 브리프 */
+.archive { padding: 0 18px 48px; }
+.archive h2 { padding: 28px 0 14px; border-top: 1px solid var(--line); font-size: 21px; }
+.post { grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 20px 0; }
+.post h3 { font-size: 16px; }
+.post li a { padding: 4px 0; font-size: 15px; line-height: 1.55; }
