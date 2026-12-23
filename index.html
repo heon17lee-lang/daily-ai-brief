@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 이 사이트에 올린 파일만 읽는다. 다른 곳으로는 아무것도 보내거나 받지 않는다 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="description" content="평일 아침마다 올라오는 AI 뉴스 5건">
+<title>DAILY AI BRIEF</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#">DAILY AI BRIEF</a>
+  <nav><a href="#" data-to="home">최신 브리프</a><a href="#archive" data-to="archive">지난 브리프</a></nav>
+</header>
+<main id="view"><p class="message">불러오는 중입니다.</p></main>
+<dialog id="zoom" aria-label="카드 크게 보기"><img alt=""></dialog>
+<noscript><p class="message">이 페이지를 보려면 자바스크립트를 켜 주세요.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
