@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<!-- 이 사이트의 파일만 읽는다. Supabase 를 연결하면 그 주소를 img-src 와 connect-src 에 더한다 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<!-- 이 사이트의 파일과 Supabase 프로젝트의 글, 이미지만 읽는다 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://ndtqpsvxltlhwoliaosw.supabase.co; connect-src 'self' https://ndtqpsvxltlhwoliaosw.supabase.co; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0A1022">
@@ -23,7 +23,7 @@
 <main id="view"><p class="message">불러오는 중입니다.</p></main>
 <dialog id="zoom" aria-label="카드 크게 보기"><img alt=""></dialog>
 <noscript><p class="message">이 페이지를 보려면 자바스크립트를 켜 주세요.</p></noscript>
-<script src="config.js?v=2"></script>
+<script src="config.js?v=3"></script>
 <script src="app.js?v=2"></script>
 </body>
 </html>
